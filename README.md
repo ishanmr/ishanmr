@@ -6,7 +6,7 @@
   </a>
 </p>
 
-<h3 align="center">Full-Stack Development · MERN · Web Design · Open Source</h3>
+<h3 align="center">Full-Stack Development · MERN · Web Design</h3>
 
 <p align="center">
   <a href="https://github.com/ishanmr"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github" alt="GitHub Follow" /></a>
@@ -20,10 +20,10 @@
 
 - 💻 **Building:** MERN stack applications, REST APIs, and web experiences
 - 🌱 **Learning:** Cloud computing, database management, and system design
-- 🎓 **Education:** BSc in Computational Science, Aishwarya College of Education, Jodhpur
+- 🎓 **Education:** BCA in Computational Science, Aishwarya College of Education
 - 📚 **Coursework:** MERN, Database Management, Cloud Computing
 - 🎯 **Goal:** Grow into a software developer building useful, well-engineered products
-- 🤝 **Open to:** Software development roles and freelance web design work — Jodhpur, on-site / hybrid
+- 🤝 **Open to:** Software development roles and freelance web design work — on-site / hybrid
 
 ## 🚀 Projects
 
@@ -67,8 +67,8 @@ MERN stack project work and experiments.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ishanmr&show_icons=true&theme=dark" alt="Ishan's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishanmr&theme=dark" alt="Ishan's GitHub streak" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ishanmr&show_icons=true&theme=dark" alt="Ishan's GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=ishanmr&theme=dark" alt="Ishan's GitHub streak" />
 </p>
 
 ## 🌐 Connect With Me
