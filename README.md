@@ -67,7 +67,7 @@ MERN stack project work and experiments.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ishanmr&show_icons=true&theme=dark" alt="Ishan's GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ishanmr&theme=dark" alt="Ishan's GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=ishanmr&theme=dark" alt="Ishan's GitHub streak" />
 </p>
 
