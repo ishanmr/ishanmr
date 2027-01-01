@@ -20,7 +20,6 @@
 
 - 💻 **Building:** MERN stack applications, REST APIs, and web experiences
 - 🌱 **Learning:** Cloud computing, database management, and system design
-- 🎓 **Education:** BCA in Computational Science, Aishwarya College of Education
 - 📚 **Coursework:** MERN, Database Management, Cloud Computing
 - 🎯 **Goal:** Grow into a software developer building useful, well-engineered products
 - 🤝 **Open to:** Software development roles and freelance web design work — on-site / hybrid
